@@ -41,7 +41,6 @@ WEB        npux.design
 | **[TROT Agent Console](https://github.com/npuxdev/trot-agent-console)** | **[Case Study](https://npux.design/case-studies/trot-agent-console)**· Source & Case Study | Enterprise agent workflows, complex operational interfaces, and design systems. |
 | **[REDTHREAD](https://github.com/npuxdev/redthread)** · Source | Agent-native investigation with evidence processing, shared state, and human-reviewed findings. |
 | **[Tax Scratchpad](https://github.com/npuxdev/tax-scratchpad)** · Source | Financial scenario modeling, calculation dependencies, and transparent provenance. |
-| **[MESA — Decision Landscape](https://github.com/npuxdev/mesa-public)** · Source | Versioned operational workflows, evidence-based analytics, and human-reviewed AI proposals. |
 | **[Agent Estimation Research](https://github.com/npuxdev/agent-estimation-research)** · Source | Reproducible experiments measuring how LLM agents estimate remaining work. |
 | **[Page Notes](https://github.com/npuxdev/page-notes)** · Source | Browser-based annotation, persistent review state, and developer-ready feedback export. |
 
